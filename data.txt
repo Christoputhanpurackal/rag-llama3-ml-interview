@@ -1,0 +1,7 @@
+SVM is a supervised machine learning algorithm used for classification and regression.
+
+KNN is a lazy learning algorithm that classifies data based on nearest neighbors.
+
+Neural networks consist of layers: input layer, hidden layer, and output layer.
+
+Gradient descent is an optimization algorithm used to minimize loss functions.

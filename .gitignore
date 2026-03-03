@@ -1,0 +1,7 @@
+rag_env/
+__pycache__/
+*.pyc
+.env
+rag_pdf.py
+read_pdf.py
+test_embeddings.py
